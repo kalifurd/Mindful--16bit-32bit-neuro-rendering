@@ -1,0 +1,2 @@
+# Contributor rules
+Read docs/FOUNDATION.md before implementing. Work in small reviewable PRs. Start with G0; do not skip gates or claim unmeasured performance. Preserve ROMs and saves; never write to game directories. No network during inference. No proprietary assets, credentials, or unapproved model weights in Git. Verify dependencies and licenses before adoption. Keep 32-bit work deferred. Report actual tests, failures, hardware and limitations. Do not merge or select a project license without owner approval.
